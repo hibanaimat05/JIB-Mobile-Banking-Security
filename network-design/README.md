@@ -11,7 +11,7 @@ for the Jordan Islamic Bank Mobile Banking Application.
 
 ## Network Topology
 
-![Network Topology](Network-Topology.png)
+![Network Topology](Network-Topology.png.png)
 
 ## IP Addressing Table
 
